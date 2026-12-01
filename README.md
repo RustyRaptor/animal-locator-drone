@@ -76,7 +76,8 @@ today (it is a good example of what a small team can ship in a semester, not of 
 
 ## Licence
 
-MIT in the repositories that carry a licence (dogfinder-app, captain, simulation); the design-only repositories do not.
+MIT: this hub, `dogfinder-app`, `captain` and `simulation`. The design-only repositories (`video-broadcaster`,
+`dogfinder-backend`, `pixhawk`, `virtual-lab`) do not carry a licence.
 
 ---
 
