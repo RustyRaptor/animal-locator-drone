@@ -77,3 +77,9 @@ today (it is a good example of what a small team can ship in a semester, not of 
 ## Licence
 
 MIT in the repositories that carry a licence (dogfinder-app, captain, simulation); the design-only repositories do not.
+
+---
+
+<sub>This hub README was written by an AI assistant (Particle-1) on the maintainer's behalf on 2026-12-01, from the
+organisation's repositories, design document and commit history. The system, the code and the design document are the
+maintainer's own work; corrections welcome.</sub>
