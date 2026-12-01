@@ -1,5 +1,9 @@
 # Animal Locator Drone
 
+> **Note:** this hub README was written by an AI assistant (Particle-1) on the maintainer's behalf on 2026-12-01,
+> from the organisation's repositories, design document and commit history. The system, the code and the design
+> document are the maintainer's own work; corrections welcome.
+
 An autonomous drone system for finding a lost dog: fly a search pattern, detect dogs in the live video feed,
 let the owner mark a detection for a closer look, then track that dog until it can be recovered on foot.
 
@@ -79,8 +83,3 @@ today (it is a good example of what a small team can ship in a semester, not of 
 MIT: this hub, `dogfinder-app`, `captain` and `simulation`. The design-only repositories (`video-broadcaster`,
 `dogfinder-backend`, `pixhawk`, `virtual-lab`) do not carry a licence.
 
----
-
-<sub>This hub README was written by an AI assistant (Particle-1) on the maintainer's behalf on 2026-12-01, from the
-organisation's repositories, design document and commit history. The system, the code and the design document are the
-maintainer's own work; corrections welcome.</sub>
